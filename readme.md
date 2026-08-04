@@ -53,9 +53,9 @@ MY_ENGINE/
 | method_4 | MA5 × MA20 金叉死叉 | ✅ 可用 |
 | method_5 | 海龟突破 | ✅ 可用 |
 | method_6 | 逆势 Counter | ✅ 可用 |
-| method_7 | Bollinger | ❌ 引擎传参 bug |
-| method_8 | ER-Turtle | ❌ 引擎传参 bug |
-| method_9 | GK-Skew | ❌ 引擎传参 bug |
+| method_7 | Bollinger | ✅ 可用 |
+| method_8 | ER-Turtle | ✅ 可用 |
+| method_9 | GK-Skew | ✅ 可用 |
 
 ## 输出说明
 

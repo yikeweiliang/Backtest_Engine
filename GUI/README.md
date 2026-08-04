@@ -48,11 +48,13 @@ python GUI/main.py
 - MA5 × MA20 金叉死叉 (method_4)
 - 海龟突破 (method_5)
 - 逆势 Counter (method_6)
+- Bollinger (method_7)
+- ER-Turtle (method_8)
+- GK-Skew (method_9)
 
 其余策略的失败原因：
 
 - method_2 / method_3：依赖 `MACD.py` 写入的 EMA/KDJ 指标列，当前 `DATA` 中没有这些列
-- method_7 / method_8 / method_9：引擎内部传参 bug（信号函数多一个 `value` 参数）
 
 method_2 / method_3 的指标列可通过「数据维护」页的指标计算功能生成。
 
